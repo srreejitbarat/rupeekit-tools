@@ -1,21 +1,21 @@
 {
   "schemaVersion": 1,
   "status": "ok",
-  "asOf": "2026-11-30",
-  "fetchedAt": "2026-11-30T12:28:41.097Z",
+  "asOf": "2026-12-01",
+  "fetchedAt": "2026-12-01T00:51:21.483Z",
   "derived": {
-    "perGramFine": 12654,
+    "perGramFine": 12408.51,
     "perGram": {
-      "24K": 12641.35,
-      "22K": 11591.07,
-      "18K": 9490.5,
-      "14K": 7402.59
+      "24K": 12396.1,
+      "22K": 11366.2,
+      "18K": 9306.38,
+      "14K": 7258.98
     },
     "per10Gram": {
-      "24K": 126413.49,
-      "22K": 115910.67,
-      "18K": 94905.02,
-      "14K": 74025.92
+      "24K": 123961.04,
+      "22K": 113661.97,
+      "18K": 93063.84,
+      "14K": 72589.8
     }
   },
   "reference": {
@@ -23,25 +23,25 @@
     "note": "No independent reference responded this cycle; the derived rate was published without an external cross-check."
   },
   "purchase": {
-    "perGramFine": 13033.62,
+    "perGramFine": 12780.77,
     "perGram": {
-      "24K": 13020.59,
-      "22K": 11938.8,
-      "18K": 9775.22,
-      "14K": 7624.67
+      "24K": 12767.99,
+      "22K": 11707.18,
+      "18K": 9585.58,
+      "14K": 7476.75
     },
     "per10Gram": {
-      "24K": 130205.9,
-      "22K": 119387.99,
-      "18K": 97752.17,
-      "14K": 76246.7
+      "24K": 127679.87,
+      "22K": 117071.83,
+      "18K": 95855.76,
+      "14K": 74767.49
     },
     "note": "Valuation rate plus 3% GST. Excludes making charges and wastage, which jewellers add on top."
   },
   "loanValuation": {
     "carat": "22K",
     "basis": "30-day trailing average of 22K per-gram bullion value",
-    "averagePerGram": 12105.92,
+    "averagePerGram": 12069.28,
     "sampleDays": 30,
     "sufficient": true,
     "note": null
@@ -50,24 +50,24 @@
     "spot": [
       {
         "provider": "gold-api.com",
-        "xauUsd": 3680.070068,
-        "fetchedAt": "2026-11-30T12:28:40.615Z"
+        "xauUsd": 3635.649902,
+        "fetchedAt": "2026-12-01T00:51:20.973Z"
       },
       {
         "provider": "coinbase-paxg",
-        "xauUsd": 3641.26,
-        "fetchedAt": "2026-11-30T12:28:40.723Z"
+        "xauUsd": 3598.8,
+        "fetchedAt": "2026-12-01T00:51:21.114Z"
       },
       {
         "provider": "yahoo-gc-f",
-        "xauUsd": 3669.5,
-        "fetchedAt": "2026-11-30T12:28:40.839Z"
+        "xauUsd": 3633.1,
+        "fetchedAt": "2026-12-01T00:51:21.213Z"
       }
     ],
     "fx": {
       "provider": "frankfurter",
-      "usdInr": 93,
-      "fetchedAt": "2026-11-30T12:28:40.993Z"
+      "usdInr": 92.31,
+      "fetchedAt": "2026-12-01T00:51:21.401Z"
     },
     "levies": {
       "importDutyPct": 15,
