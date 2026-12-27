@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "status": "ok",
   "asOf": "2026-12-27",
-  "fetchedAt": "2026-12-27T09:33:44.358Z",
+  "fetchedAt": "2026-12-27T17:43:41.256Z",
   "derived": {
     "perGramFine": 12491.08,
     "perGram": {
@@ -51,23 +51,23 @@
       {
         "provider": "gold-api.com",
         "xauUsd": 3636.98999,
-        "fetchedAt": "2026-12-27T09:33:43.768Z"
+        "fetchedAt": "2026-12-27T17:43:40.676Z"
       },
       {
         "provider": "coinbase-paxg",
-        "xauUsd": 3614.63,
-        "fetchedAt": "2026-12-27T09:33:43.903Z"
+        "xauUsd": 3617.23,
+        "fetchedAt": "2026-12-27T17:43:40.833Z"
       },
       {
         "provider": "yahoo-gc-f",
         "xauUsd": 3651.5,
-        "fetchedAt": "2026-12-27T09:33:44.036Z"
+        "fetchedAt": "2026-12-27T17:43:40.960Z"
       }
     ],
     "fx": {
       "provider": "frankfurter",
       "usdInr": 92.89,
-      "fetchedAt": "2026-12-27T09:33:44.200Z"
+      "fetchedAt": "2026-12-27T17:43:41.145Z"
     },
     "levies": {
       "importDutyPct": 15,
