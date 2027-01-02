@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "status": "ok",
-  "asOf": "2027-01-01",
-  "fetchedAt": "2027-01-01T19:22:01.752Z",
+  "asOf": "2027-01-02",
+  "fetchedAt": "2027-01-02T09:41:49.228Z",
   "derived": {
     "perGramFine": 12371.87,
     "perGram": {
@@ -41,7 +41,7 @@
   "loanValuation": {
     "carat": "22K",
     "basis": "30-day trailing average of 22K per-gram bullion value",
-    "averagePerGram": 11539.71,
+    "averagePerGram": 11524.65,
     "sampleDays": 30,
     "sufficient": true,
     "note": null
@@ -51,23 +51,23 @@
       {
         "provider": "gold-api.com",
         "xauUsd": 3577.629883,
-        "fetchedAt": "2027-01-01T19:22:01.249Z"
+        "fetchedAt": "2027-01-02T09:41:48.497Z"
       },
       {
         "provider": "coinbase-paxg",
-        "xauUsd": 3552.02,
-        "fetchedAt": "2027-01-01T19:22:01.347Z"
+        "xauUsd": 3533.44,
+        "fetchedAt": "2027-01-02T09:41:48.607Z"
       },
       {
         "provider": "yahoo-gc-f",
         "xauUsd": 3588.9,
-        "fetchedAt": "2027-01-01T19:22:01.452Z"
+        "fetchedAt": "2027-01-02T09:41:48.777Z"
       }
     ],
     "fx": {
       "provider": "frankfurter",
       "usdInr": 93.53,
-      "fetchedAt": "2027-01-01T19:22:01.652Z"
+      "fetchedAt": "2027-01-02T09:41:49.056Z"
     },
     "levies": {
       "importDutyPct": 15,
